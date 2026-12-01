@@ -1,15 +1,15 @@
 {
   "ios": {
-    "version": "1.0.49",
-    "notes": "1. 默认解锁阈值调整为 -80 dBm、关锁阈值 -90 dBm；仍停留在旧默认 -70/-80 的用户会一次性迁移，首页提示一次\n2. 蓝牙意外断开且已远离时记录“待强制上锁”，重连认证成功即优先补发上锁帧；手动解锁保护中或判定在车内不强制锁，断线期间无法越过蓝牙发送\n3. 锁屏/后台切换改为 inactive 延迟 1.5 秒复查，减少控制中心/来电导致的连接抖动\n4. 首页自动感应开关增加安全确认，并显示自动感应状态\n5. 自动动作同向冷却统一为 5 秒；连接恢复时清理旧错误提示",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.49/NFCKey-iOS-1.0.49.ipa"
+    "version": "1.0.50",
+    "notes": "1. 修复解锁后回锁过快：回锁窗口到期时若当前信号仍高于关锁阈值，保持解锁，不再在走近/上车前发锁帧\n2. 断线补锁只在断前信号确实低于关锁阈值时排队，-85 dBm 左右不再误判为已远离",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.50/NFCKey-iOS-1.0.50.ipa"
   },
   "android": {
-    "version": "1.0.49",
-    "versionCode": 60,
-    "sha256": "d6180e52d196e259106025f0d889202fdb83c08b677895da437a82c7f6ab83e1",
+    "version": "1.0.50",
+    "versionCode": 61,
+    "sha256": "fa34ab7531cf005f605bb1ae9f597b3d5426e8ab51906deb5adc7e376546bb16",
     "size": 5030390,
-    "notes": "1. 默认开锁阈值改为 -80 dBm、关锁阈值 -90 dBm；旧默认 -70/-80 一次性迁移并提示\n2. 解锁/关锁保护重构：手动解锁 120 秒内不自动上锁，手动上锁后必须先离开再靠近\n3. 自动解锁后的回锁窗口增加车内保护；确认离开才回锁，不再用单帧信号/模块状态误判\n4. 连接即解锁要求新鲜信号达到开锁阈值；自动上锁不再被 0x23/0x27 模块状态拦截\n5. 断线支持待强制上锁/普通补锁；手动断开持久暂停，首页可恢复，通知栏可暂停感应\n6. 首页显示自动感应状态，开启增加安全确认；诊断补充状态机运行时、丢帧与断线前 RSSI",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.49/NFCKey-Android-1.0.49.apk"
+    "notes": "1. 修复部分设备搜不到/连不上：绑定 MAC 与实际广播地址不一致时按设备名称兜底，服务发现后再校验\n2. 修复关闭自动心跳后锁控提示“需要密码认证”：手动锁控/寻车/后备箱使用独立认证帧，不再依赖自动心跳开关",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.50/NFCKey-Android-1.0.50.apk"
   }
 }
