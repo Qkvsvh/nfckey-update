@@ -1,15 +1,15 @@
 {
   "ios": {
-    "version": "1.0.50",
-    "notes": "1. 修复解锁后回锁过快：回锁窗口到期时若当前信号仍高于关锁阈值，保持解锁，不再在走近/上车前发锁帧\n2. 断线补锁只在断前信号确实低于关锁阈值时排队，-85 dBm 左右不再误判为已远离",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.50/NFCKey-iOS-1.0.50.ipa"
+    "version": "1.0.51",
+    "notes": "1. 修复到达关锁阈值后仍不上锁：信号明显弱于阈值时清除“已上车/手动解锁保护/已锁存”状态，重新按阈值发锁\n2. 回锁窗口到期仅在信号确实低于关锁阈值时才回锁，避免走近/上车前提前锁车",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.51/NFCKey-iOS-1.0.51.ipa"
   },
   "android": {
-    "version": "1.0.50",
-    "versionCode": 61,
-    "sha256": "fa34ab7531cf005f605bb1ae9f597b3d5426e8ab51906deb5adc7e376546bb16",
+    "version": "1.0.51",
+    "versionCode": 62,
+    "sha256": "d0297ac2817bcee55003cff280d45d3aeceb0e534cbb83c99653596a3f522e30",
     "size": 5030390,
-    "notes": "1. 修复部分设备搜不到/连不上：绑定 MAC 与实际广播地址不一致时按设备名称兜底，服务发现后再校验\n2. 修复关闭自动心跳后锁控提示“需要密码认证”：手动锁控/寻车/后备箱使用独立认证帧，不再依赖自动心跳开关",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.50/NFCKey-Android-1.0.50.apk"
+    "notes": "1. 修复到达关锁阈值后仍不上锁：信号明显弱于阈值时清除“已上车/手动解锁保护/已锁存”状态，重新按阈值发锁\n2. 回锁窗口到期仅在信号确实低于关锁阈值时才回锁，避免走近/上车前提前锁车",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.51/NFCKey-Android-1.0.51.apk"
   }
 }
