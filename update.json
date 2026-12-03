@@ -1,15 +1,15 @@
 {
   "ios": {
-    "version": "1.0.52",
-    "notes": "1. 自动感应响应提速：阈值附近 RSSI 采样从 100ms 提升到 50ms；关锁从设定阈值即开始计时，不再等到更弱 2dB\n2. 默认上锁延迟改为 0.2 秒（可选 0.1/0.2/0.5/1/2/3/5/10 秒）；深度远离时首个采样立即发锁，强信号解锁单次采样触发\n3. 设置页新增「接收新版本推送」开关，关闭后启动/回前台不再自动检查，仍可手动检查",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.54/NFCKey-iOS-1.0.52.ipa"
+    "version": "1.0.53",
+    "notes": "1. 修复到达关锁阈值仍不锁：阈值即可开始计时，回锁窗口不再把“到阈值但未确认离开”误判为已上车；到期复查留 2dB 抖动余量\n2. 修复断线后不补锁：断前最后信号已在关锁阈值或更弱时排队强制上锁，并清除旧的“可能在车内”标记\n3. 修复手动上锁后靠近不自动解锁：信号到关锁阈值即解除手动锁 hold/定位依赖；离开后再靠近即使 App 认为已解锁也会补发解锁\n4. 上锁被状态门控拦下时写入诊断日志，直接记录原因",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.55/NFCKey-iOS-1.0.53.ipa"
   },
   "android": {
-    "version": "1.0.54",
-    "versionCode": 65,
-    "sha256": "4ece6e38c4d44a24775c6dfcb3cd33d47dba73ca9fa7e1cbbd8f239a80862cee",
+    "version": "1.0.55",
+    "versionCode": 66,
+    "sha256": "74b35715a831d1fc3c247fa2339a25aee31f5ceba09e0a4e33dc183ccb7ac7cf",
     "size": 5030390,
-    "notes": "1. 自动感应响应提速：阈值附近 RSSI 采样从 100ms 提升到 50ms（后台阈值附近 100ms、其它 300ms）；关锁从设定阈值即开始计时\n2. 默认上锁延迟改为 0.2 秒（可选 0.1/0.2/0.5/1/2/3/5/10 秒）；深度远离时首个采样立即发锁，强信号解锁单次采样触发\n3. 设置页新增「接收新版本推送」开关，关闭后启动/回前台不再自动检查，仍可手动检查\n4. 含 1.0.53 首页超出一屏时的滚动修复",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.54/NFCKey-Android-1.0.54.apk"
+    "notes": "1. 修复到达关锁阈值仍不锁：阈值即可开始计时，回锁窗口不再把“到阈值但未确认离开”误判为已上车；到期复查留 2dB 抖动余量\n2. 修复断线后不补锁：断前最后信号已在关锁阈值或更弱时排队强制上锁，并清除旧的“可能在车内”标记\n3. 修复手动上锁后靠近不自动解锁：信号到关锁阈值即解除手动锁 hold；离开后再靠近即使 App 认为已解锁也会补发解锁\n4. 上锁被状态门控拦下时写入诊断日志；保留 1.0.54 的响应提速与更新推送开关",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.55/NFCKey-Android-1.0.55.apk"
   }
 }
