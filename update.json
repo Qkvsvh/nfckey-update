@@ -1,15 +1,15 @@
 {
   "ios": {
-    "version": "1.0.54",
-    "notes": "1. 自动上锁补发：发锁后 1.5/3 秒若仍在上锁区，自动重发最多 2 次，避免模块丢帧出现“App 显示发了锁、车没锁”\n2. 修复 GPS 误判导致 30 秒反复自动解锁：信号仍强于关锁阈值+2 时不采信定位“已离开”\n3. 断线认证失败不再弹模态框，只记录日志，避免遮挡自动重连界面\n4. 保留 1.0.53 的阈值计时/回锁窗口/断线补锁/自动解锁修复",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.56/NFCKey-iOS-1.0.54.ipa"
+    "version": "1.0.55",
+    "notes": "1. 认证成功后优先读取 RSSI，再查询锁状态：靠近车辆自动解锁提前约 0.5–1 秒\n2. 自动上锁补发：发锁后 1.5/3 秒若仍在上锁区，自动重发最多 2 次，避免模块丢帧出现“App 显示发了锁、车没锁”\n3. 修复 GPS 误判导致 30 秒反复自动解锁；断线认证失败不再弹模态框\n4. 保留 1.0.53 的阈值计时/回锁窗口/断线补锁/自动解锁修复",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.57/NFCKey-iOS-1.0.55.ipa"
   },
   "android": {
-    "version": "1.0.56",
-    "versionCode": 67,
-    "sha256": "6ae8a5375761e5270752417a6125b76b6511b05fad6ba5c2d4ebf30a35b9e514",
+    "version": "1.0.57",
+    "versionCode": 68,
+    "sha256": "fc292e8d0140ea0c4cca683ae1bd8e9f76a73c0f849b1e987ed27c0652951126",
     "size": 5030390,
-    "notes": "1. 自动上锁补发：发锁后 1.5/3 秒若仍在上锁区，自动重发最多 2 次，避免模块丢帧出现“App 显示发了锁、车没锁”\n2. 修复回锁窗口在车内/车旁反复自动解锁；到阈值即可计时，不再要求阈值−2 或定位确认\n3. 断线认证失败只记录日志，不弹模态框；保留 1.0.55 的阈值/断线补锁/自动解锁修复\n4. 保留 1.0.54 的响应提速与更新推送开关",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.56/NFCKey-Android-1.0.56.apk"
+    "notes": "1. 认证成功后优先读取 RSSI，再查询锁状态：靠近车辆自动解锁提前约 0.5–1 秒\n2. 自动上锁补发：发锁后 1.5/3 秒若仍在上锁区，自动重发最多 2 次，避免模块丢帧出现“App 显示发了锁、车没锁”\n3. 修复回锁窗口反复自动解锁与 GPS 误判；断线认证失败不弹模态框\n4. 保留 1.0.55/1.0.56 的阈值/断线补锁/自动解锁/响应提速修复",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.57/NFCKey-Android-1.0.57.apk"
   }
 }
