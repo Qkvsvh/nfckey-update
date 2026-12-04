@@ -1,15 +1,15 @@
 {
   "ios": {
-    "version": "1.0.53",
-    "notes": "1. 修复到达关锁阈值仍不锁：阈值即可开始计时，回锁窗口不再把“到阈值但未确认离开”误判为已上车；到期复查留 2dB 抖动余量\n2. 修复断线后不补锁：断前最后信号已在关锁阈值或更弱时排队强制上锁，并清除旧的“可能在车内”标记\n3. 修复手动上锁后靠近不自动解锁：信号到关锁阈值即解除手动锁 hold/定位依赖；离开后再靠近即使 App 认为已解锁也会补发解锁\n4. 上锁被状态门控拦下时写入诊断日志，直接记录原因",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.55/NFCKey-iOS-1.0.53.ipa"
+    "version": "1.0.54",
+    "notes": "1. 自动上锁补发：发锁后 1.5/3 秒若仍在上锁区，自动重发最多 2 次，避免模块丢帧出现“App 显示发了锁、车没锁”\n2. 修复 GPS 误判导致 30 秒反复自动解锁：信号仍强于关锁阈值+2 时不采信定位“已离开”\n3. 断线认证失败不再弹模态框，只记录日志，避免遮挡自动重连界面\n4. 保留 1.0.53 的阈值计时/回锁窗口/断线补锁/自动解锁修复",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.56/NFCKey-iOS-1.0.54.ipa"
   },
   "android": {
-    "version": "1.0.55",
-    "versionCode": 66,
-    "sha256": "74b35715a831d1fc3c247fa2339a25aee31f5ceba09e0a4e33dc183ccb7ac7cf",
+    "version": "1.0.56",
+    "versionCode": 67,
+    "sha256": "6ae8a5375761e5270752417a6125b76b6511b05fad6ba5c2d4ebf30a35b9e514",
     "size": 5030390,
-    "notes": "1. 修复到达关锁阈值仍不锁：阈值即可开始计时，回锁窗口不再把“到阈值但未确认离开”误判为已上车；到期复查留 2dB 抖动余量\n2. 修复断线后不补锁：断前最后信号已在关锁阈值或更弱时排队强制上锁，并清除旧的“可能在车内”标记\n3. 修复手动上锁后靠近不自动解锁：信号到关锁阈值即解除手动锁 hold；离开后再靠近即使 App 认为已解锁也会补发解锁\n4. 上锁被状态门控拦下时写入诊断日志；保留 1.0.54 的响应提速与更新推送开关",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.55/NFCKey-Android-1.0.55.apk"
+    "notes": "1. 自动上锁补发：发锁后 1.5/3 秒若仍在上锁区，自动重发最多 2 次，避免模块丢帧出现“App 显示发了锁、车没锁”\n2. 修复回锁窗口在车内/车旁反复自动解锁；到阈值即可计时，不再要求阈值−2 或定位确认\n3. 断线认证失败只记录日志，不弹模态框；保留 1.0.55 的阈值/断线补锁/自动解锁修复\n4. 保留 1.0.54 的响应提速与更新推送开关",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.56/NFCKey-Android-1.0.56.apk"
   }
 }
