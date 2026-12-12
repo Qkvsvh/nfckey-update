@@ -1,15 +1,15 @@
 {
   "ios": {
-    "version": "1.0.60",
-    "notes": "1. 前台主连接与缓存直连等待时间延长：信号良好时由 5 秒调整为 8 秒，弱信号由 8 秒调整为 12 秒；模块广播间隔约 2 秒时，不再在连接即将成功前提前取消\n2. 扫描无结果后的直连重试、回前台接管、围栏预连接等快速重试窗口由 2 秒统一调整为 6 秒，至少覆盖 3 个广播周期\n3. 后台系统级自动重连窗口保持 60 秒不变，锁屏保活与自动感应逻辑不受影响",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.61/NFCKey-iOS-1.0.60.ipa"
+    "version": "1.0.61",
+    "notes": "1. 新增「日志记录」总开关，默认关闭；关闭后不再写入新的连接、认证、锁控、更新与崩溃日志，已有日志保留\n2. 关闭日志时，诊断抓取会提示先开启；诊断报告会标注日志记录状态，排查问题前需手动开启\n3. 日志开关在设置页与诊断中心均可操作，重启后保持上次选择",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.62/NFCKey-iOS-1.0.61.ipa"
   },
   "android": {
-    "version": "1.0.61",
-    "versionCode": 72,
-    "sha256": "488f8a1d830bb5b23f11d0c6276754545171127e9a8717aed31e09cbe0b46281",
-    "size": 5030390,
-    "notes": "1. 前台直连等待时间由 6 秒延长到 8 秒，给广播间隔约 2 秒的模块留出足够建链时间，避免连接在成功前被提前取消\n2. 后台系统级 autoConnect 仍为 12 秒并保留续期，锁屏/后台自动感应不受影响",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.61/NFCKey-Android-1.0.61.apk"
+    "version": "1.0.62",
+    "versionCode": 74,
+    "sha256": "f67730230a0471e10a219784de871094bb169a4f58dc8dc7e0ef4b27acf96d99",
+    "size": 5046774,
+    "notes": "1. 新增「日志记录」总开关，默认关闭；关闭后不再写入新的连接、认证、锁控、更新与崩溃日志，已有日志保留\n2. 关闭日志时，诊断抓取会提示先开启；诊断报告会标注日志记录状态，排查问题前需手动开启\n3. 日志开关在设置页与诊断中心均可操作，重启后保持上次选择",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.62/NFCKey-Android-1.0.62.apk"
   }
 }
