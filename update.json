@@ -1,15 +1,15 @@
 {
   "ios": {
-    "version": "1.0.61",
-    "notes": "1. 新增「日志记录」总开关，默认关闭；关闭后不再写入新的连接、认证、锁控、更新与崩溃日志，已有日志保留\n2. 关闭日志时，诊断抓取会提示先开启；诊断报告会标注日志记录状态，排查问题前需手动开启\n3. 日志开关在设置页与诊断中心均可操作，重启后保持上次选择",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.62/NFCKey-iOS-1.0.61.ipa"
+    "version": "1.0.62",
+    "notes": "1. 默认阈值调整为开锁 -80 / 关锁 -85 / 紧急关锁 -90 dBm；旧默认 -80/-90 自动迁移到新默认，自定义阈值保持不变\n2. 修复到达上锁阈值后蓝牙断开导致车辆未锁：重连后保留补锁意图，连续确认回到车旁才取消，回到关锁区即补锁\n3. 回锁窗口、已判定在车内与手动解锁保护期间不会被单帧弱信号误触发上锁；刚发出上锁后立即断线也会在重连后补锁",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.63/NFCKey-iOS-1.0.62.ipa"
   },
   "android": {
-    "version": "1.0.62",
-    "versionCode": 74,
-    "sha256": "f67730230a0471e10a219784de871094bb169a4f58dc8dc7e0ef4b27acf96d99",
+    "version": "1.0.63",
+    "versionCode": 76,
+    "sha256": "5a69a26a55f537e21d978381bb72ee530e8453ee82bd1726366e654b7327b4cd",
     "size": 5046774,
-    "notes": "1. 新增「日志记录」总开关，默认关闭；关闭后不再写入新的连接、认证、锁控、更新与崩溃日志，已有日志保留\n2. 关闭日志时，诊断抓取会提示先开启；诊断报告会标注日志记录状态，排查问题前需手动开启\n3. 日志开关在设置页与诊断中心均可操作，重启后保持上次选择",
-    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.62/NFCKey-Android-1.0.62.apk"
+    "notes": "1. 默认阈值调整为开锁 -80 / 关锁 -85 / 紧急关锁 -90 dBm；旧默认 -80/-90 自动迁移到新默认，自定义阈值保持不变\n2. 修复到达上锁阈值后蓝牙断开导致车辆未锁：重连后保留补锁意图，连续确认回到车旁才取消，回到关锁区即补锁\n3. 回锁窗口、已判定在车内与手动解锁保护期间不会被单帧弱信号误触发上锁；刚发出上锁后立即断线也会在重连后补锁",
+    "downloadUrl": "https://github.com/Qkvsvh/nfckey-update/releases/download/app-1.0.63/NFCKey-Android-1.0.63.apk"
   }
 }
